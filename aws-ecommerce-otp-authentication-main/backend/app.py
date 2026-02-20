@@ -12,7 +12,7 @@ CORS(app)
 
 # ---------------- CONFIGURATION ----------------
 db_config = {
-    "host": "dev.c8h8simk8khk.us-east-1.rds.amazonaws.com",
+    "host": "cloud.clysuae42d94.us-east-1.rds.amazonaws.com",
     "user": "admin",
     "password": "Cloud123",
     "database": "cloud"
